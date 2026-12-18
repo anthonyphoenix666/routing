@@ -10,9 +10,9 @@
   "DomesticDNSType": "DoU",
   "DomesticDNSDomain": "",
   "DomesticDNSIP": "77.88.8.8",
-  "Geoipurl": "https://cdn.jsdelivr.net/gh/mvrvntn/routing@release/geoip.dat",
-  "Geositeurl": "https://cdn.jsdelivr.net/gh/mvrvntn/routing@release/geosite.dat",
-  "LastUpdated": "1797487960",
+  "Geoipurl": "https://cdn.jsdelivr.net/gh/anthonyphoenix666/routing@release/geoip.dat",
+  "Geositeurl": "https://cdn.jsdelivr.net/gh/anthonyphoenix666/routing@release/geosite.dat",
+  "LastUpdated": "1797572395",
   "DnsHosts": {
     "lkfl2.nalog.ru": "213.24.64.175",
     "lknpd.nalog.ru": "213.24.64.181",
