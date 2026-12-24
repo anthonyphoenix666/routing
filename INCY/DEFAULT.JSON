@@ -12,7 +12,7 @@
   "DomesticDNSIP": "77.88.8.8",
   "Geoipurl": "https://cdn.jsdelivr.net/gh/anthonyphoenix666/routing@release/geoip.dat",
   "Geositeurl": "https://cdn.jsdelivr.net/gh/anthonyphoenix666/routing@release/geosite.dat",
-  "LastUpdated": "1798006736",
+  "LastUpdated": "1798093607",
   "DnsHosts": {
     "lkfl2.nalog.ru": "213.24.64.175",
     "lknpd.nalog.ru": "213.24.64.181",
